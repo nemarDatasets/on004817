@@ -2,7 +2,7 @@
   "version": "2.0",
   "pipeline_stage": "validated",
   "title": "EEG-attention-rsvp-exp2",
-  "description": "EEG recordings from experiment 2 of a study on how the brain prioritises task-relevant information during rapid serial visual presentation (RSVP). In this experiment, small objects were presented on top of large letters. The data accompany Grootswagers et al. (2021) and support analyses of the temporal dynamics of attention-dependent neural representations.",
+  "description": "EEG recordings from experiment 2 of a study on how the brain prioritises task-relevant information during rapid serial visual presentation (RSVP). In this experiment, small objects were presented on top of big letters. The dataset supports analyses of the temporal dynamics of attention-dependent visual object processing.",
   "license": "CC0",
   "dataset_type": "raw",
   "authors": {
@@ -52,10 +52,10 @@
       "term": "rapid serial visual presentation"
     },
     {
-      "term": "task-relevant information"
+      "term": "object recognition"
     },
     {
-      "term": "object recognition"
+      "term": "task-relevant information"
     }
   ],
   "related_identifiers": [
